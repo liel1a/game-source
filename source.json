@@ -1,0 +1,21 @@
+{
+  "name": "爱趣游戏推广源（示例）",
+  "sourceicon": "https://oss.aiqu.com/upload/open/20260920/9cdb00c90fe319f934c8932ef7dcd08c.png",
+  "message": "爱趣游戏推广源",
+  "payURL": "",
+  "unlockURL": "",
+  "website": "https://www.1t.cn/?tgid=47732",
+  "apps": [
+    {
+      "name": "幻灵召唤师",
+      "type": "1",
+      "version": "1.0.0",
+      "versionDate": "2026-12-19T00:00:00+00:00",
+      "versionDescription": "天天送200永久代金券；登录送2222抽；完成七日任务可领神话蛇灵。",
+      "lock": "0",
+      "downloadURL": "nsk-sign://web?url=https://qudao.5535.cn/down/indexios1/ag/1698509/gid/27637.html",
+      "isLanZouCloud": "0",
+      "iconURL": "https://oss.aiqu.com/upload/open/20260920/9cdb00c90fe319f934c8932ef7dcd08c.png"
+    }
+  ]
+}
